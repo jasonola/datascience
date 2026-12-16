@@ -2,7 +2,7 @@
 
 ## Jason Ola's data science portfolio 
 
-Welcome to my github profile ! I'm Jason Ola, student at Université de Lausanne in Computer Science for humanities, and Geography, and EPFL extension school graduate in [machine learning](https://github.com/jasonola/datascience/blob/master/certifications/EPFL_ML_certificate.pdf) as well as [communication and visualisation](https://github.com/jasonola/datascience/blob/master/certifications/EPFL_communication_visualisation_certificate.pdf). In this repository you will find the work I've done so far during my studies at UNIL, EPFL and personal projects regarding Data Science. 
+Welcome to my github profile ! I'm Jason Ola, a Data Analyst with a Bachelor in Computer Science for Human Sciences (and studies in Geography) from Université de Lausanne. I'm also an EPFL extension school graduate in [machine learning](https://github.com/jasonola/datascience/blob/master/certifications/EPFL_ML_certificate.pdf) as well as [communication and visualisation](https://github.com/jasonola/datascience/blob/master/certifications/EPFL_communication_visualisation_certificate.pdf). In this repository you will find the work I've done so far during my studies at UNIL, EPFL and personal projects regarding Data Science. 
 Let me guide you through my files and projects !
 
 ## Python
