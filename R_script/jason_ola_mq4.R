@@ -133,7 +133,7 @@ table_cont <- table(spss_file$tendance_parti, spss_file$frontiere_int)
 #Test
 cat("Posons h0 : les variables sont indépendantes à alpha = 0.05")
 chisq.test(table_cont)
-cat("P > alpha, on rejette l'hypothèse d'indépendance.",
+cat("P > alpha, on ne rejette pas l'hypothèse d'indépendance.",
     "Cependant, le nombre faible de données rend l'analyse peu pertinente")
 
 #A4
@@ -180,7 +180,7 @@ test_moyenne <- function(x, mu,
     cat(paste0("h0 : mu = ",mu,"\n"))
     cat(paste0("h1 : mu > ",mu,"\n"))
     #Calcul de la valeur P
-    p = pt(-abs(t), df=df)
+    p = pt(t, df=df, lower.tail=FALSE)
   }
   #cat pour imprimer dans la console les différents résultats
   cat("N = ", n, "\n")
