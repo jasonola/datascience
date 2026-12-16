@@ -133,7 +133,7 @@ table_cont <- table(spss_file$tendance_parti, spss_file$frontiere_int)
 #Test
 cat("Posons h0 : les variables sont indépendantes à alpha = 0.05")
 chisq.test(table_cont)
-cat("P > alpha, on rejette l'hypothèse d'indépendance.",
+cat("P > alpha, on ne rejette pas l'hypothèse d'indépendance.",
     "Cependant, le nombre faible de données rend l'analyse peu pertinente")
 
 #A4
