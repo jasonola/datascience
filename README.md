@@ -1,4 +1,4 @@
-# Data Scientist / Shiny app developper
+# Data Analyst / Shiny app developer
 
 ## Jason Ola's data science portfolio 
 
